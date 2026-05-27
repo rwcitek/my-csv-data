@@ -1,0 +1,4 @@
+date,runtime_seconds,status
+2026-05-25,45.2,success
+2026-05-26,51.8,success
+2026-05-27,12.4,failed
